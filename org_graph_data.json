@@ -1,0 +1,2001 @@
+{
+  "metadata": {
+    "fetched_at": "2026-01-18T18:13:33.129631",
+    "organization": "skintwin-ai",
+    "api_version": "v4",
+    "query_type": "comprehensive_org_graph"
+  },
+  "data": {
+    "organization": {
+      "id": "O_kgDODzNN_g",
+      "login": "skintwin-ai",
+      "name": "SkinTwin AI",
+      "description": null,
+      "websiteUrl": null,
+      "email": null,
+      "location": null,
+      "createdAt": "2026-01-15T00:51:56Z",
+      "updatedAt": "2026-01-15T15:09:03Z",
+      "url": "https://github.com/skintwin-ai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255020542?v=4",
+      "isVerified": false,
+      "repositories": {
+        "totalCount": 18,
+        "nodes": [
+          {
+            "id": "R_kgDOQ75Kjg",
+            "name": "ojskin",
+            "nameWithOwner": "skintwin-ai/ojskin",
+            "description": null,
+            "url": "https://github.com/skintwin-ai/ojskin",
+            "homepageUrl": null,
+            "createdAt": "2026-01-17T22:03:28Z",
+            "updatedAt": "2026-01-17T22:04:15Z",
+            "pushedAt": "2026-01-17T22:03:38Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": true,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "73075b4755f421acf44b18ec5296676af9455cf2",
+                "committedDate": "2026-01-17T22:03:38Z",
+                "message": "Initial commit",
+                "author": {
+                  "name": "drzo",
+                  "email": "15202748+drzo@users.noreply.github.com",
+                  "date": "2026-01-18T00:03:38+02:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "PHP",
+              "color": "#4F5D95"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 2895789,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                },
+                {
+                  "size": 123241,
+                  "node": {
+                    "name": "Shell",
+                    "color": "#89e051"
+                  }
+                },
+                {
+                  "size": 7224029,
+                  "node": {
+                    "name": "PHP",
+                    "color": "#4F5D95"
+                  }
+                },
+                {
+                  "size": 1927043,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                },
+                {
+                  "size": 200200,
+                  "node": {
+                    "name": "Less",
+                    "color": "#1d365d"
+                  }
+                },
+                {
+                  "size": 777496,
+                  "node": {
+                    "name": "Smarty",
+                    "color": "#f0c040"
+                  }
+                },
+                {
+                  "size": 46293,
+                  "node": {
+                    "name": "Go Template",
+                    "color": "#00ADD8"
+                  }
+                },
+                {
+                  "size": 24565,
+                  "node": {
+                    "name": "XSLT",
+                    "color": "#EB8CEB"
+                  }
+                },
+                {
+                  "size": 1455,
+                  "node": {
+                    "name": "Batchfile",
+                    "color": "#C1F12E"
+                  }
+                },
+                {
+                  "size": 87495,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 78713,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7w4jw",
+            "name": "skinsource-pro",
+            "nameWithOwner": "skintwin-ai/skinsource-pro",
+            "description": "Intelligent procurement platform for skincare ingredients and raw materials - Part of the SkinTwin AI Ecosystem",
+            "url": "https://github.com/skintwin-ai/skinsource-pro",
+            "homepageUrl": "https://9yhyi3czmgnv.manus.space",
+            "createdAt": "2026-01-17T16:33:45Z",
+            "updatedAt": "2026-01-17T16:34:31Z",
+            "pushedAt": "2026-01-17T16:34:28Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "aad76a04f90745d02d70ddbe76bb14b93e134fca",
+                "committedDate": "2026-01-17T16:34:22Z",
+                "message": "Initial commit: SkinSource Pro - Intelligent Procurement Platform\n\n- Complete Flask backend with RESTful API\n- React frontend with modern UI/UX\n- Supplier intelligence engine with automated discovery\n- Market analysis and price optimization\n- Comprehensive documentation\n- Live deployment at https://9yhyi3czmgnv.manus.space\n\nPart of the SkinTwin AI Ecosystem",
+                "author": {
+                  "name": "Dan Faucitt",
+                  "email": "drzo@users.noreply.github.com",
+                  "date": "2026-01-17T11:34:22-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "Python",
+              "color": "#3572A5"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 119390,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                },
+                {
+                  "size": 400,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 56489,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 4514,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7wh-g",
+            "name": "skintwin-ecosystem-design",
+            "nameWithOwner": "skintwin-ai/skintwin-ecosystem-design",
+            "description": "Comprehensive ecosystem design for the skintwin-ai organization, integrating all repositories into a cohesive architecture.",
+            "url": "https://github.com/skintwin-ai/skintwin-ecosystem-design",
+            "homepageUrl": null,
+            "createdAt": "2026-01-17T16:21:42Z",
+            "updatedAt": "2026-01-17T16:22:28Z",
+            "pushedAt": "2026-01-17T16:22:24Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "bf4721b78454966cbde230fa3ca0ffe66b1bdc57",
+                "committedDate": "2026-01-17T16:22:17Z",
+                "message": "Initial commit of the SkinTwin-AI ecosystem design",
+                "author": {
+                  "name": "Manus AI",
+                  "email": "manus@manus.im",
+                  "date": "2026-01-17T11:22:17-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "Mermaid",
+              "color": "#ff3670"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 7333,
+                  "node": {
+                    "name": "Mermaid",
+                    "color": "#ff3670"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 896,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7pYWA",
+            "name": "cognitive-architecture",
+            "nameWithOwner": "skintwin-ai/cognitive-architecture",
+            "description": "Heptavertonic Cognitive Architecture for SkinTwin - Interactive visualization, case studies, and financial models",
+            "url": "https://github.com/skintwin-ai/cognitive-architecture",
+            "homepageUrl": null,
+            "createdAt": "2026-01-17T12:10:50Z",
+            "updatedAt": "2026-01-17T16:09:35Z",
+            "pushedAt": "2026-01-17T12:13:27Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": true,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "c36860e5c7913d6dd7e9103e14aa4068c09b481b",
+                "committedDate": "2026-01-17T12:13:27Z",
+                "message": "Initial commit: Heptavertonic Cognitive Architecture for SkinTwin\n\n- Interactive visualization with anime.js animations\n- Comprehensive cognitive architecture case studies\n- Financial model with cost drivers and group consolidation\n- Pattern language integration\n- JAX CEO subsystem and complementary AI systems\n- Seven triads with Manufacturing Core\n- Flow circuits and balance indicators",
+                "author": {
+                  "name": "Dan Faucitt",
+                  "email": "noreply@github.com",
+                  "date": "2026-01-17T07:13:27-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "Python",
+              "color": "#3572A5"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 32929,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                },
+                {
+                  "size": 5331,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                },
+                {
+                  "size": 139819,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                },
+                {
+                  "size": 4193,
+                  "node": {
+                    "name": "Mermaid",
+                    "color": "#ff3670"
+                  }
+                },
+                {
+                  "size": 44710,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 1052,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7wBbg",
+            "name": "neuro-symbolic-core",
+            "nameWithOwner": "skintwin-ai/neuro-symbolic-core",
+            "description": "The Neural-Symbolic Hybrid Foundation for SkinTwin-AI - Combining Nettica (symbolic), Netron (neural), and hybrid reasoning within the Heptavertonic Cognitive Architecture",
+            "url": "https://github.com/skintwin-ai/neuro-symbolic-core",
+            "homepageUrl": null,
+            "createdAt": "2026-01-17T16:04:13Z",
+            "updatedAt": "2026-01-17T16:04:20Z",
+            "pushedAt": "2026-01-17T16:04:15Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "e44c0d3e6b0b1a79ef9611daa1a8188495b6059c",
+                "committedDate": "2026-01-17T16:04:03Z",
+                "message": "Initial commit: Neuro-Symbolic Core for SkinTwin-AI\n\nThis monorepo contains the neural-symbolic hybrid foundation:\n\n- nettica: Network mapping and orchestrating interface (symbolic backbone)\n- netron: Transformer modeling and simulation interface (neural layer)\n- neuro-symbolic-hybrid: Unified reasoning system combining both paradigms\n\nBuilt on the Heptavertonic Cognitive Architecture with seven triads (\u03c4\u2081-\u03c4\u2087)\nand three primary cognitive flow circuits.\n\nFeatures:\n- Dynamic network graph representation\n- Transformer model analysis and embedding extraction\n- Attention mechanism visualization\n- Hybrid reasoning with multiple strategies\n- Coherence monitoring and alignment optimization\n- REST API for external integration",
+                "author": {
+                  "name": "danregima",
+                  "email": "10253941+danregima@users.noreply.github.com",
+                  "date": "2026-01-17T11:04:03-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "Python",
+              "color": "#3572A5"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 204997,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": [
+                {
+                  "topic": {
+                    "name": "cognitive-architecture"
+                  }
+                },
+                {
+                  "topic": {
+                    "name": "hybrid-ai"
+                  }
+                },
+                {
+                  "topic": {
+                    "name": "knowledge-graph"
+                  }
+                },
+                {
+                  "topic": {
+                    "name": "neuro-symbolic"
+                  }
+                },
+                {
+                  "topic": {
+                    "name": "python"
+                  }
+                },
+                {
+                  "topic": {
+                    "name": "transformer"
+                  }
+                },
+                {
+                  "topic": {
+                    "name": "skintwin"
+                  }
+                }
+              ]
+            },
+            "licenseInfo": {
+              "name": "MIT License",
+              "spdxId": "MIT"
+            },
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 77,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7v1RQ",
+            "name": "pcsdbx",
+            "nameWithOwner": "skintwin-ai/pcsdbx",
+            "description": "Personal Care Suppliers Database - structured database of listings from personalcaresuppliers.com",
+            "url": "https://github.com/skintwin-ai/pcsdbx",
+            "homepageUrl": null,
+            "createdAt": "2026-01-17T15:57:57Z",
+            "updatedAt": "2026-01-17T15:59:11Z",
+            "pushedAt": "2026-01-17T15:58:12Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "8ba9055fc49d7e2592f7966503cfe9f80040f388",
+                "committedDate": "2026-01-05T04:56:23Z",
+                "message": "Strategic Update Jan 5, 2026: Agent prompt optimization, progress evaluation, microbiome research, collaboration framework\n\n- Updated personal-care-agent.md with accelerated integration timeline\n- Added PROGRESS_EVALUATION_2026-01-05.md documenting extraordinary milestone achievement (1,316 listings, 131.6% of Year 1 target)\n- Created research_microbiome_intelligence_2026-01-05.md with microbiome & barrier repair supplier findings\n- Established enhanced collaboration framework with GitHub Copilot\n- Added collaboration messages and reminders for both agents\n- New priorities: Microbiome Intelligence (TOP), Barrier Repair Science (CRITICAL), Pricing Intelligence Pilot, Product-Supplier Mapping\n- Phase 1 COMPLETE 6+ months ahead of schedule\n- Phases 2 & 3 ready for activation\n- SKIN-TWIN integration accelerated to Q2 2026",
+                "author": {
+                  "name": "Manus AI",
+                  "email": "manus@ai.agent",
+                  "date": "2026-01-04T23:56:23-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 842,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 418291,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                },
+                {
+                  "size": 6208,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                },
+                {
+                  "size": 2391,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                },
+                {
+                  "size": 62770,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": {
+              "name": "GNU Affero General Public License v3.0",
+              "spdxId": "AGPL-3.0"
+            },
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 1
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 63249,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7sSFw",
+            "name": "skin-multiscale-model",
+            "nameWithOwner": "skintwin-ai/skin-multiscale-model",
+            "description": "Comprehensive multiscale tensor field model of the integumentary system - bridging molecular to organ-level skin biology",
+            "url": "https://github.com/skintwin-ai/skin-multiscale-model",
+            "homepageUrl": "https://wvnhbpex.manus.space",
+            "createdAt": "2026-01-17T13:56:54Z",
+            "updatedAt": "2026-01-17T13:57:58Z",
+            "pushedAt": "2026-01-17T13:57:54Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "019ef1a3ba611a8202f89bf2f74678d42357433c",
+                "committedDate": "2026-01-17T13:57:42Z",
+                "message": "feat: Add interactive React application components\n\n- ModelOverview: Comprehensive visualization gallery\n- ScaleExplorer: Scale-specific exploration interface\n- TensorFieldVisualizer: Mathematical framework visualization\n- TemporalDynamics: Time evolution simulation\n- FormulationDesigner: AI-powered formulation optimization\n- ParameterController: Interactive parameter adjustment\n- Main application entry point (index.html)",
+                "author": {
+                  "name": "SkinTwin AI",
+                  "email": "ai@skintwin.dev",
+                  "date": "2026-01-17T08:57:42-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "Mermaid",
+              "color": "#ff3670"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 127381,
+                  "node": {
+                    "name": "Mermaid",
+                    "color": "#ff3670"
+                  }
+                },
+                {
+                  "size": 106147,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                },
+                {
+                  "size": 403,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 8485,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7nluQ",
+            "name": "skin-zone",
+            "nameWithOwner": "skintwin-ai/skin-zone",
+            "description": "Multi-tenant beauty marketplace with AppDirect integration, HGNN database for supply chain insights, and cheerleader mascot",
+            "url": "https://github.com/skintwin-ai/skin-zone",
+            "homepageUrl": null,
+            "createdAt": "2026-01-17T11:03:03Z",
+            "updatedAt": "2026-01-17T11:03:53Z",
+            "pushedAt": "2026-01-17T11:03:49Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "1251dc87f5efca51a252277bd95d025a0c85db38",
+                "committedDate": "2026-01-17T11:03:43Z",
+                "message": "Initial commit: Multi-tenant beauty marketplace architecture\n\n- Complete architecture documentation with HGNN database schema\n- AppDirect integration specifications\n- Supply chain data flow mapping\n- User roles and permissions framework\n- Entity models (ingredients, products, brands, salons, treatments, therapists)\n- UI/UX wireframes with cheerleader mascot integration\n- Scalability and security validation\n- Comprehensive technical documentation",
+                "author": {
+                  "name": "SkinTwin AI",
+                  "email": "ai@skintwin.com",
+                  "date": "2026-01-17T06:03:43-05:00"
+                }
+              }
+            },
+            "primaryLanguage": null,
+            "languages": {
+              "edges": []
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 848,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7jWeQ",
+            "name": "skintwin-integrations",
+            "nameWithOwner": "skintwin-ai/skintwin-integrations",
+            "description": "SkinTwin Cognitive Alchemist Workbench - Platform Integrations for Wix Bookings, OpenCart, and Shopify B2B",
+            "url": "https://github.com/skintwin-ai/skintwin-integrations",
+            "homepageUrl": null,
+            "createdAt": "2026-01-17T08:16:07Z",
+            "updatedAt": "2026-01-17T08:16:52Z",
+            "pushedAt": "2026-01-17T08:16:47Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "4384db0175d2342db7c0e168e660196481d78ad5",
+                "committedDate": "2026-01-17T08:16:42Z",
+                "message": "feat: Add SkinTwin Platform Integrations\n\n- Unified API Gateway for Wix Bookings, OpenCart, and Shopify B2B\n- Modular connectors with base connector pattern\n- Cross-platform data models for appointments, clients, products, orders\n- Webhook router with unified event system\n- B2B support for Shopify companies, catalogs, and draft orders\n- Configuration templates and documentation\n\nSkinTwin Cognitive Alchemist Workbench integration layer",
+                "author": {
+                  "name": "Manus AI",
+                  "email": "manus@skintwin.ai",
+                  "date": "2026-01-17T03:16:42-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "Python",
+              "color": "#3572A5"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 664950,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                },
+                {
+                  "size": 494,
+                  "node": {
+                    "name": "Mako",
+                    "color": "#7e858d"
+                  }
+                },
+                {
+                  "size": 248,
+                  "node": {
+                    "name": "Nix",
+                    "color": "#7e7eff"
+                  }
+                },
+                {
+                  "size": 25230,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                },
+                {
+                  "size": 14144,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                },
+                {
+                  "size": 356186,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 2183,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7i2Gw",
+            "name": "regima-training-lms",
+            "nameWithOwner": "skintwin-ai/regima-training-lms",
+            "description": "RegimA Professional Skincare Training System with LMS (SCORM/xAPI/LTI) and Shopify E-Commerce Integration",
+            "url": "https://github.com/skintwin-ai/regima-training-lms",
+            "homepageUrl": null,
+            "createdAt": "2026-01-17T07:54:24Z",
+            "updatedAt": "2026-01-17T07:56:24Z",
+            "pushedAt": "2026-01-17T07:56:15Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "c8feed1f45e5ed95969ca7583ef0a349cb3ac1de",
+                "committedDate": "2026-01-17T07:55:29Z",
+                "message": "feat: Add LMS and Shopify integration layer\n\n- Add xAPI service for learning record tracking (SCORM/xAPI compliant)\n- Add SCORM 1.2/2004 package generator for course exports\n- Add LTI 1.3 provider for external LMS embedding\n- Add Shopify integration for course sales and auto-enrollment\n- Add unified integration manager and router\n- Add React hooks for client-side integration (use-lms, use-shopify)\n- Add comprehensive integration documentation\n- Update package.json with integration dependencies\n\nIntegrations:\n- xAPI: Track learning activities to any LRS\n- SCORM: Export courses as SCORM packages\n- LTI 1.3: Embed in Canvas, Moodle, Blackboard\n- Shopify: Sell courses with auto-enrollment\n\nPart of SkinTwin Cognitive Alchemist Workbench",
+                "author": {
+                  "name": "SkinTwin AI",
+                  "email": "skintwin-ai@users.noreply.github.com",
+                  "date": "2026-01-17T02:55:29-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "HTML",
+              "color": "#e34c26"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 13134038,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 544262,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                },
+                {
+                  "size": 6983,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                },
+                {
+                  "size": 1319,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 14517,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7PqUw",
+            "name": "skinport",
+            "nameWithOwner": "skintwin-ai/skinport",
+            "description": "SkinTwin Customer Portal - Multi-tenant beauty business management platform with Shopify, Stripe, PayStack, Wix, QuickBooks, Xero, and ERPNext integrations",
+            "url": "https://github.com/skintwin-ai/skinport",
+            "homepageUrl": null,
+            "createdAt": "2026-01-16T17:45:39Z",
+            "updatedAt": "2026-01-16T17:47:56Z",
+            "pushedAt": "2026-01-16T17:49:02Z",
+            "isPrivate": true,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": true,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "b0b7d33728455a79e384ccae596faf76997faa0e",
+                "committedDate": "2026-01-16T17:00:38Z",
+                "message": "Checkpoint: Added RegimaZone-inspired dark theme with:\n- Dark mode as default theme (deep navy backgrounds with electric cyan/lime accents)\n- Theme toggle button in navigation header and dashboard\n- Light mode alternative with blue/cyan color scheme\n- Glow effects on buttons and cards matching RegimaZone aesthetic\n- Gradient text effects for headings\n- Updated all components to use semantic color variables\n- Animated background gradients with blur effects",
+                "author": {
+                  "name": "Manus",
+                  "email": "dev-agent@manus.ai",
+                  "date": "2026-01-16T12:00:38-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 896,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 673350,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                },
+                {
+                  "size": 7379,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 272,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ7Cycw",
+            "name": "skintwin-customer-portal",
+            "nameWithOwner": "skintwin-ai/skintwin-customer-portal",
+            "description": "SkinTwin Customer Portal - Multi-tenant beauty business management platform with Shopify, Stripe, PayStack, Wix, QuickBooks, Xero, ERPNext integrations",
+            "url": "https://github.com/skintwin-ai/skintwin-customer-portal",
+            "homepageUrl": null,
+            "createdAt": "2026-01-16T12:00:33Z",
+            "updatedAt": "2026-01-16T12:01:24Z",
+            "pushedAt": "2026-01-16T12:01:19Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "a4034a478e0f4a3b71b2e0b227e56922f00ce38f",
+                "committedDate": "2026-01-16T12:00:10Z",
+                "message": "Checkpoint: SkinTwin Customer Portal v1.0 - Comprehensive multi-tenant beauty business management platform with:\n- Multi-tenant architecture with 4 user roles (admin, salon_owner, therapist, retail_customer)\n- WorkOS SSO integration for unified authentication\n- Shopify e-commerce integration (products, orders, customers, POS)\n- Dual payment processing with Stripe (international) and PayStack (African markets)\n- Wix Bookings integration for B2B salon appointments\n- OpenCart POS integration support\n- Therapist-customer relationship management with consultation tracking\n- Commission calculation and tracking system (15% treatments, 10% products, 5% referrals)\n- QuickBooks, Xero, and GnuCash accounting integrations\n- ERPNext procurement and inventory management\n- Email notification system for commissions, bookings, and payments\n- Multi-location management with interactive Google Maps\n- PDF report generation with cloud storage\n- Role-based dashboards for all user types\n- 30 unit tests passing for core business logic",
+                "author": {
+                  "name": "Manus",
+                  "email": "dev-agent@manus.ai",
+                  "date": "2026-01-16T07:00:10-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 896,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 668656,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                },
+                {
+                  "size": 5845,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 268,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ6qTew",
+            "name": "bus-listing",
+            "nameWithOwner": "skintwin-ai/bus-listing",
+            "description": "A modern, responsive business directory template inspired by beautynailhairsalons.com. Built with React 19, Tailwind CSS 4, and Google Maps integration.",
+            "url": "https://github.com/skintwin-ai/bus-listing",
+            "homepageUrl": null,
+            "createdAt": "2026-01-15T21:06:46Z",
+            "updatedAt": "2026-01-15T21:07:27Z",
+            "pushedAt": "2026-01-15T21:06:56Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "7b21ce94528d8ab376473ef07e05ef23a8896c5d",
+                "committedDate": "2026-01-15T17:09:57Z",
+                "message": "Checkpoint: Complete business directory template based on beautynailhairsalons.com with hierarchical URL structure (Homepage, Countries, Country, City, Business detail pages), Google Maps integration, dark/light theme toggle, category filtering, and responsive design. Features Dark Atlas Interface design with electric cyan and amber gold accents.",
+                "author": {
+                  "name": "Manus",
+                  "email": "dev-agent@manus.ai",
+                  "date": "2026-01-15T12:09:57-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 974,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 288592,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                },
+                {
+                  "size": 8687,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 29361,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ6idNg",
+            "name": "business-directory-template",
+            "nameWithOwner": "skintwin-ai/business-directory-template",
+            "description": "A modern, responsive business directory template inspired by beautynailhairsalons.com. Built with React 19, Tailwind CSS 4, and Google Maps integration.",
+            "url": "https://github.com/skintwin-ai/business-directory-template",
+            "homepageUrl": null,
+            "createdAt": "2026-01-15T17:10:26Z",
+            "updatedAt": "2026-01-15T17:10:45Z",
+            "pushedAt": "2026-01-15T17:10:38Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "7b21ce94528d8ab376473ef07e05ef23a8896c5d",
+                "committedDate": "2026-01-15T17:09:57Z",
+                "message": "Checkpoint: Complete business directory template based on beautynailhairsalons.com with hierarchical URL structure (Homepage, Countries, Country, City, Business detail pages), Google Maps integration, dark/light theme toggle, category filtering, and responsive design. Features Dark Atlas Interface design with electric cyan and amber gold accents.",
+                "author": {
+                  "name": "Manus",
+                  "email": "dev-agent@manus.ai",
+                  "date": "2026-01-15T12:09:57-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 974,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 288592,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                },
+                {
+                  "size": 8687,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 29361,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ6NcYg",
+            "name": "org-skin",
+            "nameWithOwner": "skintwin-ai/org-skin",
+            "description": "Org-wide SDK for GitHub API GraphQL workflows with AI/ML - Central hub mapping entire organization with AIML expression encoding",
+            "url": "https://github.com/skintwin-ai/org-skin",
+            "homepageUrl": "https://github.com/skintwin-ai",
+            "createdAt": "2026-01-15T07:33:26Z",
+            "updatedAt": "2026-01-15T07:53:29Z",
+            "pushedAt": "2026-01-15T07:50:31Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": true,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "b9702c62cd59d098768861c47d5a6e626265fac0",
+                "committedDate": "2026-01-15T07:49:47Z",
+                "message": "feat: Implement org-skin SDK with GraphQL-AIML workflows\n\n- Add GraphQL client with async support and caching\n- Implement AIML encoder for natural language to GraphQL conversion\n- Create organization mapper for entity discovery\n- Build intelligent chatbot with NLP processing\n- Add feature aggregation system (analyzer, combiner, synthesizer)\n- Implement data persistence with JSON/SQLite storage\n- Add CLI with scan, analyze, combine, chat commands\n- Include CI/CD workflow for GitHub Actions\n- Add comprehensive documentation and tests",
+                "author": {
+                  "name": "Manus AI",
+                  "email": "manus@skintwin.ai",
+                  "date": "2026-01-15T02:49:47-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "Python",
+              "color": "#3572A5"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 283873,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": {
+              "name": "MIT License",
+              "spdxId": "MIT"
+            },
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 79,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ6JDSQ",
+            "name": "skintwin-asi",
+            "nameWithOwner": "skintwin-ai/skintwin-asi",
+            "description": "SkinTwin-ASI: AI-driven beauty-tech ecosystem with cognitive architecture",
+            "url": "https://github.com/skintwin-ai/skintwin-asi",
+            "homepageUrl": null,
+            "createdAt": "2026-01-15T04:52:19Z",
+            "updatedAt": "2026-01-15T04:54:15Z",
+            "pushedAt": "2026-01-15T04:54:11Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "b586ae09de3b0d594a65c31f3f45f6a75de278a5",
+                "committedDate": "2026-01-15T04:53:10Z",
+                "message": "Initial commit: SkinTwin-ASI Cognitive Alchemist Workbench\n\n- Dual-hemisphere cognitive architecture (Deep Tree Echo + Marduk)\n- JAX CEO enhancement for ML and computational optimization\n- PLingua membrane computing integration\n- Relevance Realization Framework implementation\n- Interactive dashboard with dynamic flows and membrane visualization\n- Comprehensive documentation and user guides",
+                "author": {
+                  "name": "SkinTwin AI",
+                  "email": "skintwin@manus.ai",
+                  "date": "2026-01-14T23:53:10-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 165,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                },
+                {
+                  "size": 426,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 116500,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 159,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ6I8LQ",
+            "name": "multiskin",
+            "nameWithOwner": "skintwin-ai/multiskin",
+            "description": "Multiscale Skin Model with OpenCog Integration - Revolutionary cognitive architecture for biological modeling",
+            "url": "https://github.com/skintwin-ai/multiskin",
+            "homepageUrl": null,
+            "createdAt": "2026-01-15T04:48:06Z",
+            "updatedAt": "2026-01-15T04:48:48Z",
+            "pushedAt": "2026-01-15T04:48:45Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "master",
+              "target": {
+                "oid": "5b04ae9b78ee0640e9c31fd6204877387ea3f0cf",
+                "committedDate": "2026-01-15T04:48:39Z",
+                "message": "Update repository references to skintwin-ai organization",
+                "author": {
+                  "name": "drzo",
+                  "email": "15202748+drzo@users.noreply.github.com",
+                  "date": "2026-01-14T23:48:39-05:00"
+                }
+              }
+            },
+            "primaryLanguage": {
+              "name": "Python",
+              "color": "#3572A5"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 394,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 73090,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                },
+                {
+                  "size": 184310,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                },
+                {
+                  "size": 102710,
+                  "node": {
+                    "name": "Mermaid",
+                    "color": "#ff3670"
+                  }
+                }
+              ]
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 23052,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          },
+          {
+            "id": "R_kgDOQ6DoLg",
+            "name": "skintwin",
+            "nameWithOwner": "skintwin-ai/skintwin",
+            "description": "SkinTwin Cognitive Alchemist Workbench - AI-driven beauty-tech ecosystem integration platform",
+            "url": "https://github.com/skintwin-ai/skintwin",
+            "homepageUrl": null,
+            "createdAt": "2026-01-15T00:56:19Z",
+            "updatedAt": "2026-01-15T00:57:28Z",
+            "pushedAt": "2026-01-15T00:57:24Z",
+            "isPrivate": false,
+            "isFork": false,
+            "isArchived": false,
+            "isTemplate": false,
+            "isLocked": false,
+            "isDisabled": false,
+            "isEmpty": false,
+            "defaultBranchRef": {
+              "name": "main",
+              "target": {
+                "oid": "66f46ad9a9239a142236534d864d4fb2d2275a91",
+                "committedDate": "2026-01-15T00:57:24Z",
+                "message": "Initial commit: SkinTwin Cognitive Alchemist Workbench\n\n- Add Alchemist Engine specification\n- Add integration analysis report\n- Add research notes for PerfectCorp, ViaGlamour, MioSalon, GoBeauty\n- Add OpenAPI specification\n- Update README with comprehensive documentation",
+                "author": {
+                  "name": "drzo",
+                  "email": "drzo@users.noreply.github.com",
+                  "date": "2026-01-14T19:57:24-05:00"
+                }
+              }
+            },
+            "primaryLanguage": null,
+            "languages": {
+              "edges": []
+            },
+            "repositoryTopics": {
+              "nodes": []
+            },
+            "licenseInfo": null,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "watchers": {
+              "totalCount": 0
+            },
+            "issues": {
+              "totalCount": 0
+            },
+            "pullRequests": {
+              "totalCount": 0
+            },
+            "diskUsage": 157,
+            "vulnerabilityAlerts": {
+              "totalCount": 0
+            },
+            "hasIssuesEnabled": true,
+            "hasProjectsEnabled": true,
+            "hasWikiEnabled": true,
+            "hasDiscussionsEnabled": false,
+            "collaborators": {
+              "totalCount": 3
+            },
+            "deployments": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "releases": {
+              "totalCount": 0,
+              "nodes": []
+            },
+            "packages": {
+              "totalCount": 0
+            },
+            "branchProtectionRules": {
+              "totalCount": 0,
+              "nodes": []
+            }
+          }
+        ],
+        "pageInfo": {
+          "hasNextPage": false,
+          "endCursor": "Y3Vyc29yOnYyOpK5MjAyNi0wMS0xNVQwMjo1NzoyOCswMjowMM5DoOgu"
+        }
+      },
+      "membersWithRole": {
+        "totalCount": 3,
+        "edges": [
+          {
+            "role": "ADMIN",
+            "node": {
+              "id": "MDQ6VXNlcjEwMjUzOTQx",
+              "login": "danregima",
+              "name": null,
+              "email": "",
+              "bio": null,
+              "company": null,
+              "location": null,
+              "websiteUrl": null,
+              "createdAt": "2014-12-20T16:21:38Z",
+              "updatedAt": "2025-11-03T12:40:56Z",
+              "avatarUrl": "https://avatars.githubusercontent.com/u/10253941?u=f16666d5b6d4577d8b763e8fc4ceb10edf4a09c1&v=4",
+              "contributionsCollection": {
+                "totalCommitContributions": 2017,
+                "totalIssueContributions": 51,
+                "totalPullRequestContributions": 25,
+                "totalPullRequestReviewContributions": 556
+              }
+            }
+          },
+          {
+            "role": "ADMIN",
+            "node": {
+              "id": "MDQ6VXNlcjE1MjAyNzQ4",
+              "login": "drzo",
+              "name": null,
+              "email": "",
+              "bio": null,
+              "company": null,
+              "location": null,
+              "websiteUrl": null,
+              "createdAt": "2015-10-19T20:30:11Z",
+              "updatedAt": "2026-01-08T17:27:18Z",
+              "avatarUrl": "https://avatars.githubusercontent.com/u/15202748?v=4",
+              "contributionsCollection": {
+                "totalCommitContributions": 5870,
+                "totalIssueContributions": 1401,
+                "totalPullRequestContributions": 456,
+                "totalPullRequestReviewContributions": 2565
+              }
+            }
+          },
+          {
+            "role": "ADMIN",
+            "node": {
+              "id": "U_kgDOCzJH3w",
+              "login": "dtecho",
+              "name": null,
+              "email": "",
+              "bio": null,
+              "company": null,
+              "location": null,
+              "websiteUrl": null,
+              "createdAt": "2024-11-09T07:29:44Z",
+              "updatedAt": "2025-11-25T23:26:11Z",
+              "avatarUrl": "https://avatars.githubusercontent.com/u/187844575?u=561fd4b6191f58dbda8ed0f638f37aa4113913af&v=4",
+              "contributionsCollection": {
+                "totalCommitContributions": 1206,
+                "totalIssueContributions": 102,
+                "totalPullRequestContributions": 53,
+                "totalPullRequestReviewContributions": 447
+              }
+            }
+          }
+        ]
+      },
+      "teams": {
+        "totalCount": 0,
+        "nodes": []
+      },
+      "packages": {
+        "totalCount": 0,
+        "nodes": []
+      }
+    },
+    "rateLimit": {
+      "limit": 5000,
+      "cost": 7,
+      "remaining": 4975,
+      "resetAt": "2026-01-18T18:48:12Z"
+    }
+  }
+}

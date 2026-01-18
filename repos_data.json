@@ -1,0 +1,72 @@
+[
+  {
+    "name": "skintwin-customer-portal",
+    "description": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-01-16T12:01:24Z",
+    "url": "https://github.com/skintwin-ai/skintwin-customer-portal",
+    "defaultBranch": "main"
+  },
+  {
+    "name": "bus-listing",
+    "description": "A modern, responsive business directory template inspired by beautynailhairsalons.com. Built with React 19, Tailwind CSS 4, and Google Maps integration.",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-01-15T21:07:27Z",
+    "url": "https://github.com/skintwin-ai/bus-listing",
+    "defaultBranch": "main"
+  },
+  {
+    "name": "business-directory-template",
+    "description": "A modern, responsive business directory template inspired by beautynailhairsalons.com. Built with React 19, Tailwind CSS 4, and Google Maps integration.",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-01-15T17:10:45Z",
+    "url": "https://github.com/skintwin-ai/business-directory-template",
+    "defaultBranch": "main"
+  },
+  {
+    "name": "org-skin",
+    "description": "Org-wide SDK for GitHub API GraphQL workflows with AI/ML - Central hub mapping entire organization with AIML expression encoding",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-01-15T07:53:29Z",
+    "url": "https://github.com/skintwin-ai/org-skin",
+    "defaultBranch": "main"
+  },
+  {
+    "name": "skintwin-asi",
+    "description": "SkinTwin-ASI: AI-driven beauty-tech ecosystem with cognitive architecture",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-01-15T04:54:15Z",
+    "url": "https://github.com/skintwin-ai/skintwin-asi",
+    "defaultBranch": "main"
+  },
+  {
+    "name": "multiskin",
+    "description": "Multiscale Skin Model with OpenCog Integration - Revolutionary cognitive architecture for biological modeling",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-01-15T04:48:48Z",
+    "url": "https://github.com/skintwin-ai/multiskin",
+    "defaultBranch": "master"
+  },
+  {
+    "name": "skintwin",
+    "description": "SkinTwin Cognitive Alchemist Workbench - AI-driven beauty-tech ecosystem integration platform",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-01-15T00:57:28Z",
+    "url": "https://github.com/skintwin-ai/skintwin",
+    "defaultBranch": "main"
+  }
+]
